@@ -35,6 +35,29 @@ An end-to-end analytical case study using 12 months of synthetic data for a fict
 | Pandas & NumPy | Data pipelines | GitHub Actions |
 | Forecast evaluation | Reporting data models | Technical documentation |
 
+## Technology toolkit
+
+<p>
+<img src="assets/icons/python.svg" width="42" alt="Python" title="Python"/>
+<img src="assets/icons/sql.svg" width="42" alt="SQL" title="SQL"/>
+<img src="assets/icons/pandas-numpy.svg" width="42" alt="Pandas and NumPy"/>
+<img src="assets/icons/streamlit.svg" width="42" alt="Streamlit"/>
+<img src="assets/icons/github-actions.svg" width="42" alt="GitHub Actions"/>
+<img src="assets/icons/power-bi.svg" width="42" alt="Power BI"/>
+</p>
+
+## GitHub activity
+
+[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=ramprabhasmuppavarapu&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/ramprabhasmuppavarapu)
+
+[![Most-used public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ramprabhasmuppavarapu&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/ramprabhasmuppavarapu?tab=repositories)
+
+[![Contribution streak](https://streak-stats.demolab.com/?user=ramprabhasmuppavarapu&theme=tokyonight&hide_border=true)](https://github.com/ramprabhasmuppavarapu#contribution-activity)
+
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ramprabhasmuppavarapu&theme=tokyo-night&hide_border=true)](https://github.com/ramprabhasmuppavarapu#contribution-activity)
+
+*Activity cards use third-party public GitHub data services and may be cached or temporarily unavailable.*
+
 ## Engineering principles
 
 - Start with the business decision, stakeholder needs, and measurable acceptance criteria.
