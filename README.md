@@ -1,25 +1,52 @@
 # Ram Prabhas Muppavarapu
 
-![Midnight navy banner for Ram Prabhas Muppavarapu, featuring a stylized line chart](assets/profile-banner.svg)
+![Midnight navy portfolio banner](assets/profile-banner.svg)
 
-My portfolio focuses on business analysis, data engineering, and business intelligence. I studied at **Trine University**. I build projects that connect business requirements with reproducible data pipelines, dashboards, and decision briefs.
+**Business Analytics · Business Intelligence · Data & Automation**
 
-[Portfolio website](https://ramprabhasmuppavarapu.github.io/) · [LinkedIn](https://www.linkedin.com/in/ram-prabhas-muppavarapu-522248147)
+Graduate studies in Business Analytics at Trine University. My portfolio explores how business requirements translate into reliable analytical systems, measurable operational outcomes, and decision-ready reporting.
 
-## Featured case study
+[LinkedIn](https://www.linkedin.com/in/ram-prabhas-muppavarapu-522248147) · [Portfolio website](https://ramprabhasmuppavarapu.github.io/)
 
-### Hotel Revenue & Operations Analytics
+## Selected work
 
-[![Hotel Revenue & Operations Analytics, a synthetic analytics case study](assets/social/hotel-analytics.png)](https://github.com/ramprabhasmuppavarapu/my-first-project-)
+### 01 / Hotel Revenue & Operations Analytics
 
-A fictional 120-room hotel uses 12 months of synthetic data to examine channel costs, housekeeping workload, and short-term demand. The repository includes a Streamlit dashboard, SQL reporting marts, forecast evaluation, and business requirements.
+[![Hotel Revenue & Operations Analytics](assets/social/hotel-analytics.png)](https://github.com/ramprabhasmuppavarapu/my-first-project-)
 
-- [Property performance dashboard](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/screenshots/overview.png)
-- [Forecast and benchmark results](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/screenshots/forecast.png)
-- [Executive recommendations](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/recommendations.md)
+An end-to-end analytical case study using 12 months of synthetic data for a fictional 120-room hotel. The project examines distribution economics, housekeeping capacity, and demand forecasting through a management decision framework.
 
-## Technology
+| Workstream | Evidence |
+| --- | --- |
+| Business analysis | Requirements and operational decision framing |
+| Data engineering | Reproducible pipeline and SQL reporting marts |
+| Business intelligence | [Property performance dashboard](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/screenshots/overview.png) |
+| Predictive analytics | [Forecast evaluation and benchmarks](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/screenshots/forecast.png) |
+| Executive communication | [Decision memo and recommendations](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/recommendations.md) |
+| Reporting enablement | [Power BI implementation guide](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/power-bi.md) |
 
-| <img src="assets/icons/python.svg" width="30" alt=""> Python | <img src="assets/icons/sql.svg" width="30" alt=""> SQL | <img src="assets/icons/pandas-numpy.svg" width="30" alt=""> Pandas &amp; NumPy |
+[Explore the complete case study](https://github.com/ramprabhasmuppavarapu/my-first-project-)
+
+## Technical capabilities demonstrated
+
+| Analytics | Engineering | Delivery |
 | --- | --- | --- |
-| <img src="assets/icons/streamlit.svg" width="30" alt=""> Streamlit | <img src="assets/icons/github-actions.svg" width="30" alt=""> GitHub Actions | <img src="assets/icons/power-bi.svg" width="30" alt=""> [Power BI guide](https://github.com/ramprabhasmuppavarapu/my-first-project-/blob/main/docs/power-bi.md) |
+| SQL | Python | Streamlit |
+| Pandas & NumPy | Data pipelines | GitHub Actions |
+| Forecast evaluation | Reporting data models | Technical documentation |
+
+## Engineering principles
+
+- Start with the business decision, stakeholder needs, and measurable acceptance criteria.
+- Keep analytical workflows reproducible and assumptions explicit.
+- Evaluate models against meaningful baselines and communicate limitations.
+- Separate observed evidence from simulated scenarios and proposed recommendations.
+- Document implementation choices so others can review and extend the work.
+
+## Areas of continued development
+
+Cloud infrastructure, DevOps, process automation, and enterprise BI architecture.
+
+---
+
+*Portfolio projects are learning and demonstration artifacts. Synthetic data and simulated findings are identified explicitly; they do not represent client engagements or production deployments.*
